@@ -1,0 +1,7 @@
+Text,Predicted,Spam_Prob,Confidence
+"URGENT! You have won a FREE Rs. 50,000 cash prize! Click here now to claim your reward!",SPAM,0.9997,99.97%
+"Hey, are we still meeting at the library at 5 pm for the ML study session?",HAM,0.002,99.80%
+Congratulations! Your mobile number was selected for a 100% free iPhone giveaway. Reply WIN.,SPAM,0.9932,99.32%
+Can you send me the notes from today's lecture when you get home?,HAM,0.0037,99.63%
+Limited time offer: Zero-fee personal loan pre-approved today! Call 1800-XXX-XXXX immediately.,HAM,0.0576,94.24%
+"Dinner is ready, pick up some milk on your way back please.",HAM,0.0019,99.81%
